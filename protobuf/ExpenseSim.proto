@@ -50,3 +50,7 @@ message TransactionList {
 message StatementList {
   repeated Statement statements = 1;
 }
+
+message BankMapping {
+  map<string, string> bankToId = 1;
+}
