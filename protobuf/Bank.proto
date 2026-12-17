@@ -12,6 +12,9 @@ message Bank {
   bool isActive = 5;
   string countryCode = 6;
   string externalId = 7;
+
+  double minBalance = 8;
+  double maxBalance = 9;
 }
 
 enum BankType {
@@ -44,6 +47,9 @@ message BankAccount {
   string note = 16;
   string externalId = 17;
   string userId = 18;
+
+  double minBalance = 19;
+  double maxBalance = 20;
 }
 
 enum CurrencyCode {
@@ -66,6 +72,7 @@ enum BankAccountType {
   GIC = 10;     // guaranteed investment certificate involved
   CASH_R = 11;  // real physical cash
   GOLD_R = 12;  // real physical gold - distant thought :D
+  EMER = 13;    // emergency
 }
 
 message BankAccounts {
