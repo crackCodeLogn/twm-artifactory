@@ -83,5 +83,6 @@ enum FilterBy {
   ALL = 0;
   NAME = 1;
   IFSC = 2;
-  CCY = 3;
+  CCY = 3; // country currency - for Bank Account
+  CCD = 4; // country code - for Bank
 }

@@ -624,9 +624,21 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
      */
     IFSC(2),
     /**
+     * <pre>
+     * country currency - for Bank Account
+     * </pre>
+     *
      * <code>CCY = 3;</code>
      */
     CCY(3),
+    /**
+     * <pre>
+     * country code - for Bank
+     * </pre>
+     *
+     * <code>CCD = 4;</code>
+     */
+    CCD(4),
     UNRECOGNIZED(-1),
     ;
 
@@ -652,9 +664,21 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
      */
     public static final int IFSC_VALUE = 2;
     /**
+     * <pre>
+     * country currency - for Bank Account
+     * </pre>
+     *
      * <code>CCY = 3;</code>
      */
     public static final int CCY_VALUE = 3;
+    /**
+     * <pre>
+     * country code - for Bank
+     * </pre>
+     *
+     * <code>CCD = 4;</code>
+     */
+    public static final int CCD_VALUE = 4;
 
 
     public final int getNumber() {
@@ -685,6 +709,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
         case 1: return NAME;
         case 2: return IFSC;
         case 3: return CCY;
+        case 4: return CCD;
         default: return null;
       }
     }
@@ -7304,10 +7329,11 @@ java.lang.String defaultValue) {
         "*\230\001\n\017BankAccountType\022\007\n\003CHQ\020\000\022\007\n\003SAV\020\001\022\010" +
         "\n\004TFSA\020\002\022\006\n\002NR\020\003\022\010\n\004HISA\020\004\022\007\n\003STD\020\005\022\006\n\002C" +
         "C\020\006\022\010\n\004FHSA\020\007\022\010\n\004RRSP\020\010\022\007\n\003MKT\020\t\022\007\n\003GIC\020" +
-        "\n\022\n\n\006CASH_R\020\013\022\n\n\006GOLD_R\020\014\022\010\n\004EMER\020\r*0\n\010F" +
+        "\n\022\n\n\006CASH_R\020\013\022\n\n\006GOLD_R\020\014\022\010\n\004EMER\020\r*9\n\010F" +
         "ilterBy\022\007\n\003ALL\020\000\022\010\n\004NAME\020\001\022\010\n\004IFSC\020\002\022\007\n\003" +
-        "CCY\020\003B;\n.com.vv.personal.twm.artifactory" +
-        ".generated.bankB\tBankProtob\006proto3"
+        "CCY\020\003\022\007\n\003CCD\020\004B;\n.com.vv.personal.twm.ar" +
+        "tifactory.generated.bankB\tBankProtob\006pro" +
+        "to3"
       };
       descriptor = com.google.protobuf.Descriptors.FileDescriptor
         .internalBuildGeneratedFileFrom(descriptorData,
