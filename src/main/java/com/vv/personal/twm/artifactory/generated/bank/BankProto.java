@@ -144,6 +144,132 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
   }
 
   /**
+   * Protobuf enum {@code CountryCode}
+   */
+  public enum CountryCode
+      implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>CA = 0;</code>
+     */
+    CA(0),
+    /**
+     * <code>IN = 1;</code>
+     */
+    IN(1),
+    /**
+     * <code>US = 2;</code>
+     */
+    US(2),
+    UNRECOGNIZED(-1),
+    ;
+
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 37,
+        /* patch= */ 0,
+        /* suffix= */ "",
+        "CountryCode");
+    }
+    /**
+     * <code>CA = 0;</code>
+     */
+    public static final int CA_VALUE = 0;
+    /**
+     * <code>IN = 1;</code>
+     */
+    public static final int IN_VALUE = 1;
+    /**
+     * <code>US = 2;</code>
+     */
+    public static final int US_VALUE = 2;
+
+
+    public final int getNumber() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalArgumentException(
+            "Can't get the number of an unknown enum value.");
+      }
+      return value;
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static CountryCode valueOf(int value) {
+      return forNumber(value);
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static CountryCode forNumber(int value) {
+      switch (value) {
+        case 0: return CA;
+        case 1: return IN;
+        case 2: return US;
+        default: return null;
+      }
+    }
+
+    public static com.google.protobuf.Internal.EnumLiteMap<CountryCode>
+        internalGetValueMap() {
+      return internalValueMap;
+    }
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+        CountryCode> internalValueMap =
+          new com.google.protobuf.Internal.EnumLiteMap<CountryCode>() {
+            public CountryCode findValueByNumber(int number) {
+              return CountryCode.forNumber(number);
+            }
+          };
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+        getValueDescriptor() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalStateException(
+            "Can't get the descriptor of an unrecognized enum value.");
+      }
+      return getDescriptor().getValue(ordinal());
+    }
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptorForType() {
+      return getDescriptor();
+    }
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptor() {
+      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(1);
+    }
+
+    private static final CountryCode[] VALUES = values();
+
+    public static CountryCode valueOf(
+        com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+      if (desc.getType() != getDescriptor()) {
+        throw new java.lang.IllegalArgumentException(
+          "EnumValueDescriptor is not for this type.");
+      }
+      if (desc.getIndex() == -1) {
+        return UNRECOGNIZED;
+      }
+      return VALUES[desc.getIndex()];
+    }
+
+    private final int value;
+
+    private CountryCode(int value) {
+      this.value = value;
+    }
+
+    // @@protoc_insertion_point(enum_scope:CountryCode)
+  }
+
+  /**
    * Protobuf enum {@code CurrencyCode}
    */
   public enum CurrencyCode
@@ -243,7 +369,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
     }
     public static com.google.protobuf.Descriptors.EnumDescriptor
         getDescriptor() {
-      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(1);
+      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(2);
     }
 
     private static final CurrencyCode[] VALUES = values();
@@ -580,7 +706,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
     }
     public static com.google.protobuf.Descriptors.EnumDescriptor
         getDescriptor() {
-      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(2);
+      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(3);
     }
 
     private static final BankAccountType[] VALUES = values();
@@ -740,7 +866,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
     }
     public static com.google.protobuf.Descriptors.EnumDescriptor
         getDescriptor() {
-      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(3);
+      return com.vv.personal.twm.artifactory.generated.bank.BankProto.getDescriptor().getEnumType(4);
     }
 
     private static final FilterBy[] VALUES = values();
@@ -824,15 +950,27 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
     boolean getIsActive();
 
     /**
-     * <code>string countryCode = 6;</code>
+     * <pre>
+     * Deprecated: Use `ccd` (field 10) instead.
+     * </pre>
+     *
+     * <code>string countryCode = 6 [deprecated = true];</code>
+     * @deprecated Bank.countryCode is deprecated.
+     *     See Bank.proto;l=13
      * @return The countryCode.
      */
-    java.lang.String getCountryCode();
+    @java.lang.Deprecated java.lang.String getCountryCode();
     /**
-     * <code>string countryCode = 6;</code>
+     * <pre>
+     * Deprecated: Use `ccd` (field 10) instead.
+     * </pre>
+     *
+     * <code>string countryCode = 6 [deprecated = true];</code>
+     * @deprecated Bank.countryCode is deprecated.
+     *     See Bank.proto;l=13
      * @return The bytes for countryCode.
      */
-    com.google.protobuf.ByteString
+    @java.lang.Deprecated com.google.protobuf.ByteString
         getCountryCodeBytes();
 
     /**
@@ -858,6 +996,25 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
      * @return The maxBalance.
      */
     double getMaxBalance();
+
+    /**
+     * <pre>
+     * Replaces `countryCode`
+     * </pre>
+     *
+     * <code>.CountryCode ccd = 10;</code>
+     * @return The enum numeric value on the wire for ccd.
+     */
+    int getCcdValue();
+    /**
+     * <pre>
+     * Replaces `countryCode`
+     * </pre>
+     *
+     * <code>.CountryCode ccd = 10;</code>
+     * @return The ccd.
+     */
+    com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode getCcd();
   }
   /**
    * Protobuf type {@code Bank}
@@ -887,6 +1044,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       contactNumber_ = "";
       countryCode_ = "";
       externalId_ = "";
+      ccd_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -1058,11 +1216,17 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
     @SuppressWarnings("serial")
     private volatile java.lang.Object countryCode_ = "";
     /**
-     * <code>string countryCode = 6;</code>
+     * <pre>
+     * Deprecated: Use `ccd` (field 10) instead.
+     * </pre>
+     *
+     * <code>string countryCode = 6 [deprecated = true];</code>
+     * @deprecated Bank.countryCode is deprecated.
+     *     See Bank.proto;l=13
      * @return The countryCode.
      */
     @java.lang.Override
-    public java.lang.String getCountryCode() {
+    @java.lang.Deprecated public java.lang.String getCountryCode() {
       java.lang.Object ref = countryCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
@@ -1075,11 +1239,17 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string countryCode = 6;</code>
+     * <pre>
+     * Deprecated: Use `ccd` (field 10) instead.
+     * </pre>
+     *
+     * <code>string countryCode = 6 [deprecated = true];</code>
+     * @deprecated Bank.countryCode is deprecated.
+     *     See Bank.proto;l=13
      * @return The bytes for countryCode.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
+    @java.lang.Deprecated public com.google.protobuf.ByteString
         getCountryCodeBytes() {
       java.lang.Object ref = countryCode_;
       if (ref instanceof java.lang.String) {
@@ -1154,6 +1324,32 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       return maxBalance_;
     }
 
+    public static final int CCD_FIELD_NUMBER = 10;
+    private int ccd_ = 0;
+    /**
+     * <pre>
+     * Replaces `countryCode`
+     * </pre>
+     *
+     * <code>.CountryCode ccd = 10;</code>
+     * @return The enum numeric value on the wire for ccd.
+     */
+    @java.lang.Override public int getCcdValue() {
+      return ccd_;
+    }
+    /**
+     * <pre>
+     * Replaces `countryCode`
+     * </pre>
+     *
+     * <code>.CountryCode ccd = 10;</code>
+     * @return The ccd.
+     */
+    @java.lang.Override public com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode getCcd() {
+      com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode result = com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode.forNumber(ccd_);
+      return result == null ? com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode.UNRECOGNIZED : result;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1195,6 +1391,9 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       if (java.lang.Double.doubleToRawLongBits(maxBalance_) != 0) {
         output.writeDouble(9, maxBalance_);
       }
+      if (ccd_ != com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode.CA.getNumber()) {
+        output.writeEnum(10, ccd_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -1229,6 +1428,10 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       if (java.lang.Double.doubleToRawLongBits(maxBalance_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeDoubleSize(9, maxBalance_);
+      }
+      if (ccd_ != com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode.CA.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(10, ccd_);
       }
       return size;
     }
@@ -1273,6 +1476,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       if (java.lang.Double.doubleToLongBits(getMaxBalance())
           != java.lang.Double.doubleToLongBits(
               other.getMaxBalance())) return false;
+      if (ccd_ != other.ccd_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1305,6 +1509,8 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       hash = (37 * hash) + MAXBALANCE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getMaxBalance()));
+      hash = (37 * hash) + CCD_FIELD_NUMBER;
+      hash = (53 * hash) + ccd_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1445,6 +1651,7 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
         externalId_ = "";
         minBalance_ = 0D;
         maxBalance_ = 0D;
+        ccd_ = 0;
         return this;
       }
 
@@ -1515,6 +1722,10 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
           result.maxBalance_ = maxBalance_;
           
         }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.ccd_ = ccd_;
+          ;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -1566,6 +1777,9 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
         }
         if (java.lang.Double.doubleToRawLongBits(other.getMaxBalance()) != 0) {
           setMaxBalance(other.getMaxBalance());
+        }
+        if (other.ccd_ != 0) {
+          setCcdValue(other.getCcdValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1636,6 +1850,11 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 73
+              case 80: {
+                ccd_ = input.readEnum();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1955,10 +2174,16 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object countryCode_ = "";
       /**
-       * <code>string countryCode = 6;</code>
+       * <pre>
+       * Deprecated: Use `ccd` (field 10) instead.
+       * </pre>
+       *
+       * <code>string countryCode = 6 [deprecated = true];</code>
+       * @deprecated Bank.countryCode is deprecated.
+       *     See Bank.proto;l=13
        * @return The countryCode.
        */
-      public java.lang.String getCountryCode() {
+      @java.lang.Deprecated public java.lang.String getCountryCode() {
         java.lang.Object ref = countryCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
@@ -1971,10 +2196,16 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string countryCode = 6;</code>
+       * <pre>
+       * Deprecated: Use `ccd` (field 10) instead.
+       * </pre>
+       *
+       * <code>string countryCode = 6 [deprecated = true];</code>
+       * @deprecated Bank.countryCode is deprecated.
+       *     See Bank.proto;l=13
        * @return The bytes for countryCode.
        */
-      public com.google.protobuf.ByteString
+      @java.lang.Deprecated public com.google.protobuf.ByteString
           getCountryCodeBytes() {
         java.lang.Object ref = countryCode_;
         if (ref instanceof String) {
@@ -1988,11 +2219,17 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string countryCode = 6;</code>
+       * <pre>
+       * Deprecated: Use `ccd` (field 10) instead.
+       * </pre>
+       *
+       * <code>string countryCode = 6 [deprecated = true];</code>
+       * @deprecated Bank.countryCode is deprecated.
+       *     See Bank.proto;l=13
        * @param value The countryCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCountryCode(
+      @java.lang.Deprecated public Builder setCountryCode(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         countryCode_ = value;
@@ -2001,21 +2238,33 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string countryCode = 6;</code>
+       * <pre>
+       * Deprecated: Use `ccd` (field 10) instead.
+       * </pre>
+       *
+       * <code>string countryCode = 6 [deprecated = true];</code>
+       * @deprecated Bank.countryCode is deprecated.
+       *     See Bank.proto;l=13
        * @return This builder for chaining.
        */
-      public Builder clearCountryCode() {
+      @java.lang.Deprecated public Builder clearCountryCode() {
         countryCode_ = getDefaultInstance().getCountryCode();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
       /**
-       * <code>string countryCode = 6;</code>
+       * <pre>
+       * Deprecated: Use `ccd` (field 10) instead.
+       * </pre>
+       *
+       * <code>string countryCode = 6 [deprecated = true];</code>
+       * @deprecated Bank.countryCode is deprecated.
+       *     See Bank.proto;l=13
        * @param value The bytes for countryCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCountryCodeBytes(
+      @java.lang.Deprecated public Builder setCountryCodeBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
@@ -2157,6 +2406,78 @@ public final class BankProto extends com.google.protobuf.GeneratedFile {
       public Builder clearMaxBalance() {
         bitField0_ = (bitField0_ & ~0x00000100);
         maxBalance_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private int ccd_ = 0;
+      /**
+       * <pre>
+       * Replaces `countryCode`
+       * </pre>
+       *
+       * <code>.CountryCode ccd = 10;</code>
+       * @return The enum numeric value on the wire for ccd.
+       */
+      @java.lang.Override public int getCcdValue() {
+        return ccd_;
+      }
+      /**
+       * <pre>
+       * Replaces `countryCode`
+       * </pre>
+       *
+       * <code>.CountryCode ccd = 10;</code>
+       * @param value The enum numeric value on the wire for ccd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCcdValue(int value) {
+        ccd_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Replaces `countryCode`
+       * </pre>
+       *
+       * <code>.CountryCode ccd = 10;</code>
+       * @return The ccd.
+       */
+      @java.lang.Override
+      public com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode getCcd() {
+        com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode result = com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode.forNumber(ccd_);
+        return result == null ? com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * Replaces `countryCode`
+       * </pre>
+       *
+       * <code>.CountryCode ccd = 10;</code>
+       * @param value The ccd to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setCcd(com.vv.personal.twm.artifactory.generated.bank.BankProto.CountryCode value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000200;
+        ccd_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Replaces `countryCode`
+       * </pre>
+       *
+       * <code>.CountryCode ccd = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCcd() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        ccd_ = 0;
         onChanged();
         return this;
       }
@@ -7303,37 +7624,38 @@ java.lang.String defaultValue) {
     static {
       java.lang.String[] descriptorData = {
         "\n\nBank.proto\032\037google/protobuf/timestamp." +
-        "proto\"\271\001\n\004Bank\022\014\n\004name\030\001 \001(\t\022\033\n\010bankType" +
+        "proto\"\330\001\n\004Bank\022\014\n\004name\030\001 \001(\t\022\033\n\010bankType" +
         "\030\002 \001(\0162\t.BankType\022\014\n\004IFSC\030\003 \001(\t\022\025\n\rconta" +
-        "ctNumber\030\004 \001(\t\022\020\n\010isActive\030\005 \001(\010\022\023\n\013coun" +
-        "tryCode\030\006 \001(\t\022\022\n\nexternalId\030\007 \001(\t\022\022\n\nmin" +
-        "Balance\030\010 \001(\001\022\022\n\nmaxBalance\030\t \001(\001\" \n\010Ban" +
-        "kList\022\024\n\005banks\030\001 \003(\0132\005.Bank\"\264\004\n\013BankAcco" +
-        "unt\022\023\n\004bank\030\001 \001(\0132\005.Bank\022\n\n\002id\030\002 \001(\t\022\016\n\006" +
-        "number\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\025\n\rtransitNum" +
-        "ber\030\005 \001(\t\022\031\n\021institutionNumber\030\006 \001(\t\022\017\n\007" +
-        "balance\030\007 \001(\001\022,\n\010metaData\030\010 \003(\0132\032.BankAc" +
-        "count.MetaDataEntry\022*\n\020bankAccountTypes\030" +
-        "\t \003(\0162\020.BankAccountType\022\030\n\020overdraftBala" +
-        "nce\030\n \001(\001\022\024\n\014interestRate\030\013 \001(\001\022\020\n\010isAct" +
-        "ive\030\014 \001(\010\022-\n\tcreatedAt\030\r \001(\0132\032.google.pr" +
-        "otobuf.Timestamp\0221\n\rlastUpdatedAt\030\016 \001(\0132" +
-        "\032.google.protobuf.Timestamp\022\032\n\003ccy\030\017 \001(\016" +
-        "2\r.CurrencyCode\022\014\n\004note\030\020 \001(\t\022\022\n\nexterna" +
-        "lId\030\021 \001(\t\022\016\n\006userId\030\022 \001(\t\022\022\n\nminBalance\030" +
-        "\023 \001(\001\022\022\n\nmaxBalance\030\024 \001(\001\032/\n\rMetaDataEnt" +
-        "ry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\".\n\014Ba" +
-        "nkAccounts\022\036\n\010accounts\030\001 \003(\0132\014.BankAccou" +
-        "nt*!\n\010BankType\022\010\n\004GOVT\020\000\022\013\n\007PRIVATE\020\001*)\n" +
-        "\014CurrencyCode\022\007\n\003CAD\020\000\022\007\n\003INR\020\001\022\007\n\003USD\020\002" +
-        "*\230\001\n\017BankAccountType\022\007\n\003CHQ\020\000\022\007\n\003SAV\020\001\022\010" +
-        "\n\004TFSA\020\002\022\006\n\002NR\020\003\022\010\n\004HISA\020\004\022\007\n\003STD\020\005\022\006\n\002C" +
-        "C\020\006\022\010\n\004FHSA\020\007\022\010\n\004RRSP\020\010\022\007\n\003MKT\020\t\022\007\n\003GIC\020" +
-        "\n\022\n\n\006CASH_R\020\013\022\n\n\006GOLD_R\020\014\022\010\n\004EMER\020\r*9\n\010F" +
-        "ilterBy\022\007\n\003ALL\020\000\022\010\n\004NAME\020\001\022\010\n\004IFSC\020\002\022\007\n\003" +
-        "CCY\020\003\022\007\n\003CCD\020\004B;\n.com.vv.personal.twm.ar" +
-        "tifactory.generated.bankB\tBankProtob\006pro" +
-        "to3"
+        "ctNumber\030\004 \001(\t\022\020\n\010isActive\030\005 \001(\010\022\027\n\013coun" +
+        "tryCode\030\006 \001(\tB\002\030\001\022\022\n\nexternalId\030\007 \001(\t\022\022\n" +
+        "\nminBalance\030\010 \001(\001\022\022\n\nmaxBalance\030\t \001(\001\022\031\n" +
+        "\003ccd\030\n \001(\0162\014.CountryCode\" \n\010BankList\022\024\n\005" +
+        "banks\030\001 \003(\0132\005.Bank\"\264\004\n\013BankAccount\022\023\n\004ba" +
+        "nk\030\001 \001(\0132\005.Bank\022\n\n\002id\030\002 \001(\t\022\016\n\006number\030\003 " +
+        "\001(\t\022\014\n\004name\030\004 \001(\t\022\025\n\rtransitNumber\030\005 \001(\t" +
+        "\022\031\n\021institutionNumber\030\006 \001(\t\022\017\n\007balance\030\007" +
+        " \001(\001\022,\n\010metaData\030\010 \003(\0132\032.BankAccount.Met" +
+        "aDataEntry\022*\n\020bankAccountTypes\030\t \003(\0162\020.B" +
+        "ankAccountType\022\030\n\020overdraftBalance\030\n \001(\001" +
+        "\022\024\n\014interestRate\030\013 \001(\001\022\020\n\010isActive\030\014 \001(\010" +
+        "\022-\n\tcreatedAt\030\r \001(\0132\032.google.protobuf.Ti" +
+        "mestamp\0221\n\rlastUpdatedAt\030\016 \001(\0132\032.google." +
+        "protobuf.Timestamp\022\032\n\003ccy\030\017 \001(\0162\r.Curren" +
+        "cyCode\022\014\n\004note\030\020 \001(\t\022\022\n\nexternalId\030\021 \001(\t" +
+        "\022\016\n\006userId\030\022 \001(\t\022\022\n\nminBalance\030\023 \001(\001\022\022\n\n" +
+        "maxBalance\030\024 \001(\001\032/\n\rMetaDataEntry\022\013\n\003key" +
+        "\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\".\n\014BankAccount" +
+        "s\022\036\n\010accounts\030\001 \003(\0132\014.BankAccount*!\n\010Ban" +
+        "kType\022\010\n\004GOVT\020\000\022\013\n\007PRIVATE\020\001*%\n\013CountryC" +
+        "ode\022\006\n\002CA\020\000\022\006\n\002IN\020\001\022\006\n\002US\020\002*)\n\014CurrencyC" +
+        "ode\022\007\n\003CAD\020\000\022\007\n\003INR\020\001\022\007\n\003USD\020\002*\230\001\n\017BankA" +
+        "ccountType\022\007\n\003CHQ\020\000\022\007\n\003SAV\020\001\022\010\n\004TFSA\020\002\022\006" +
+        "\n\002NR\020\003\022\010\n\004HISA\020\004\022\007\n\003STD\020\005\022\006\n\002CC\020\006\022\010\n\004FHS" +
+        "A\020\007\022\010\n\004RRSP\020\010\022\007\n\003MKT\020\t\022\007\n\003GIC\020\n\022\n\n\006CASH_" +
+        "R\020\013\022\n\n\006GOLD_R\020\014\022\010\n\004EMER\020\r*9\n\010FilterBy\022\007\n" +
+        "\003ALL\020\000\022\010\n\004NAME\020\001\022\010\n\004IFSC\020\002\022\007\n\003CCY\020\003\022\007\n\003C" +
+        "CD\020\004B;\n.com.vv.personal.twm.artifactory." +
+        "generated.bankB\tBankProtob\006proto3"
       };
       descriptor = com.google.protobuf.Descriptors.FileDescriptor
         .internalBuildGeneratedFileFrom(descriptorData,
@@ -7350,7 +7672,7 @@ java.lang.String defaultValue) {
     internal_static_Bank_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Bank_descriptor,
-        new java.lang.String[] { "Name", "BankType", "IFSC", "ContactNumber", "IsActive", "CountryCode", "ExternalId", "MinBalance", "MaxBalance", });
+        new java.lang.String[] { "Name", "BankType", "IFSC", "ContactNumber", "IsActive", "CountryCode", "ExternalId", "MinBalance", "MaxBalance", "Ccd", });
     internal_static_BankList_descriptor =
       getDescriptor().getMessageType(1);
     internal_static_BankList_fieldAccessorTable = new

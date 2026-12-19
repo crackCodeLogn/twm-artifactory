@@ -10,16 +10,25 @@ message Bank {
   string IFSC = 3;
   string contactNumber = 4;
   bool isActive = 5;
-  string countryCode = 6;
+  // Deprecated: Use `ccd` (field 10) instead.
+  string countryCode = 6 [deprecated = true];
   string externalId = 7;
 
   double minBalance = 8;
   double maxBalance = 9;
+  // Replaces `countryCode`
+  CountryCode ccd = 10;
 }
 
 enum BankType {
   GOVT = 0;
   PRIVATE = 1;
+}
+
+enum CountryCode {
+  CA = 0;
+  IN = 1;
+  US = 2;
 }
 
 message BankList {
