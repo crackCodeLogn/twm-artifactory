@@ -21,6 +21,9 @@ message DataPacket {
   map<int32, string> intStringMap = 12;
   repeated RepeatedDataPacket dataPacketList = 13;
 
+  map<string, bytes> stringBytesMap = 14;
+  repeated bytes bytes = 15;
+
   message Table {
     repeated TableCell entries = 1;
   }

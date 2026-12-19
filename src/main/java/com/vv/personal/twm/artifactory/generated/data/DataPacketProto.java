@@ -381,6 +381,57 @@ java.lang.String defaultValue);
      */
     com.vv.personal.twm.artifactory.generated.data.DataPacketProto.DataPacket.RepeatedDataPacketOrBuilder getDataPacketListOrBuilder(
         int index);
+
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    int getStringBytesMapCount();
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    boolean containsStringBytesMap(
+        java.lang.String key);
+    /**
+     * Use {@link #getStringBytesMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, com.google.protobuf.ByteString>
+    getStringBytesMap();
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    java.util.Map<java.lang.String, com.google.protobuf.ByteString>
+    getStringBytesMapMap();
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    /* nullable */
+com.google.protobuf.ByteString getStringBytesMapOrDefault(
+        java.lang.String key,
+        /* nullable */
+com.google.protobuf.ByteString defaultValue);
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    com.google.protobuf.ByteString getStringBytesMapOrThrow(
+        java.lang.String key);
+
+    /**
+     * <code>repeated bytes bytes = 15;</code>
+     * @return A list containing the bytes.
+     */
+    java.util.List<com.google.protobuf.ByteString> getBytesList();
+    /**
+     * <code>repeated bytes bytes = 15;</code>
+     * @return The count of bytes.
+     */
+    int getBytesCount();
+    /**
+     * <code>repeated bytes bytes = 15;</code>
+     * @param index The index of the element to return.
+     * @return The bytes at the given index.
+     */
+    com.google.protobuf.ByteString getBytes(int index);
   }
   /**
    * Protobuf type {@code DataPacket}
@@ -411,6 +462,7 @@ java.lang.String defaultValue);
           com.google.protobuf.LazyStringArrayList.emptyList();
       table_ = emptyList(com.vv.personal.twm.artifactory.generated.data.DataPacketProto.DataPacket.Table.class);
       dataPacketList_ = emptyList(com.vv.personal.twm.artifactory.generated.data.DataPacketProto.DataPacket.RepeatedDataPacket.class);
+      bytes_ = emptyList(com.google.protobuf.ByteString.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -442,6 +494,8 @@ java.lang.String defaultValue);
           return internalGetStringLongMap();
         case 12:
           return internalGetIntStringMap();
+        case 14:
+          return internalGetStringBytesMap();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -3532,6 +3586,115 @@ java.lang.String defaultValue) {
       }
     }
 
+    public static final int STRINGBYTESMAP_FIELD_NUMBER = 14;
+    private static final class StringBytesMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, com.google.protobuf.ByteString> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, com.google.protobuf.ByteString>newDefaultInstance(
+                  com.vv.personal.twm.artifactory.generated.data.DataPacketProto.internal_static_DataPacket_StringBytesMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.BYTES,
+                  com.google.protobuf.ByteString.EMPTY);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.String, com.google.protobuf.ByteString> stringBytesMap_;
+    private com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString>
+    internalGetStringBytesMap() {
+      if (stringBytesMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            StringBytesMapDefaultEntryHolder.defaultEntry);
+      }
+      return stringBytesMap_;
+    }
+    public int getStringBytesMapCount() {
+      if (stringBytesMap_ == null) { return 0; }
+      return stringBytesMap_.getMap().size();
+    }
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    @java.lang.Override
+    public boolean containsStringBytesMap(
+        java.lang.String key) {
+      java.util.Objects.requireNonNull(key, "map key");
+      return internalGetStringBytesMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getStringBytesMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, com.google.protobuf.ByteString> getStringBytesMap() {
+      return getStringBytesMapMap();
+    }
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.String, com.google.protobuf.ByteString> getStringBytesMapMap() {
+      return internalGetStringBytesMap().getMap();
+    }
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+com.google.protobuf.ByteString getStringBytesMapOrDefault(
+        java.lang.String key,
+        /* nullable */
+com.google.protobuf.ByteString defaultValue) {
+      java.util.Objects.requireNonNull(key, "map key");
+      java.util.Map<java.lang.String, com.google.protobuf.ByteString> map =
+          internalGetStringBytesMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString getStringBytesMapOrThrow(
+        java.lang.String key) {
+      java.util.Objects.requireNonNull(key, "map key");
+      java.util.Map<java.lang.String, com.google.protobuf.ByteString> map =
+          internalGetStringBytesMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int BYTES_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.ProtobufList<com.google.protobuf.ByteString> bytes_ =
+        emptyList(com.google.protobuf.ByteString.class);
+    /**
+     * <code>repeated bytes bytes = 15;</code>
+     * @return A list containing the bytes.
+     */
+    @java.lang.Override
+    public java.util.List<com.google.protobuf.ByteString>
+        getBytesList() {
+      return bytes_;
+    }
+    /**
+     * <code>repeated bytes bytes = 15;</code>
+     * @return The count of bytes.
+     */
+    public int getBytesCount() {
+      return bytes_.size();
+    }
+    /**
+     * <code>repeated bytes bytes = 15;</code>
+     * @param index The index of the element to return.
+     * @return The bytes at the given index.
+     */
+    public com.google.protobuf.ByteString getBytes(int index) {
+      return bytes_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3629,6 +3792,17 @@ java.lang.String defaultValue) {
             12);
       }
       writeDataPacketListField(output);
+      if (getStringBytesMapCount() > 0) {
+        com.google.protobuf.GeneratedMessage
+          .serializeStringMapTo(
+            output,
+            internalGetStringBytesMap(),
+            StringBytesMapDefaultEntryHolder.defaultEntry,
+            14);
+      }
+      for (int i = 0; i < bytes_.size(); i++) {
+        output.writeBytes(15, bytes_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -3782,6 +3956,29 @@ java.lang.String defaultValue) {
             }
             size += 1 * count;
           }
+      if (getStringBytesMapCount() > 0) {
+        for (java.util.Map.Entry<java.lang.String, com.google.protobuf.ByteString> entry
+             : internalGetStringBytesMap().getMap().entrySet()) {
+          com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ByteString>
+          stringBytesMap__ = StringBytesMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+              .setKey(entry.getKey())
+              .setValue(entry.getValue())
+              .buildPartial();
+          size += com.google.protobuf.CodedOutputStream
+              .computeMessageSize(14, stringBytesMap__);
+        }
+      }
+      {
+        int dataSize = 0;
+        if (!bytes_.isEmpty()) {
+          for (int i = 0; i < bytes_.size(); i++) {
+            dataSize += com.google.protobuf.CodedOutputStream
+              .computeBytesSizeNoTag(bytes_.get(i));
+          }
+          size += dataSize;
+          size += 1 * bytes_.size();
+        }
+      }
       return size;
     }
     @java.lang.Override
@@ -3832,6 +4029,10 @@ java.lang.String defaultValue) {
           other.internalGetIntStringMap())) return false;
       if (!getDataPacketListList()
           .equals(other.getDataPacketListList())) return false;
+      if (!internalGetStringBytesMap().equals(
+          other.internalGetStringBytesMap())) return false;
+      if (!getBytesList()
+          .equals(other.getBytesList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3894,6 +4095,14 @@ java.lang.String defaultValue) {
       if (getDataPacketListCount() > 0) {
         hash = (37 * hash) + DATAPACKETLIST_FIELD_NUMBER;
         hash = (53 * hash) + getDataPacketListList().hashCode();
+      }
+      if (getStringBytesMapCount() > 0) {
+        hash = (37 * hash) + STRINGBYTESMAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetStringBytesMap().hashCode();
+      }
+      if (getBytesCount() > 0) {
+        hash = (37 * hash) + BYTES_FIELD_NUMBER;
+        hash = (53 * hash) + getBytesList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -4022,6 +4231,8 @@ java.lang.String defaultValue) {
             return internalGetStringLongMap();
           case 12:
             return internalGetIntStringMap();
+          case 14:
+            return internalGetStringBytesMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -4045,6 +4256,8 @@ java.lang.String defaultValue) {
             return internalGetMutableStringLongMap();
           case 12:
             return internalGetMutableIntStringMap();
+          case 14:
+            return internalGetMutableStringBytesMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -4098,6 +4311,8 @@ java.lang.String defaultValue) {
           dataPacketListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00001000);;
+        internalGetMutableStringBytesMap().clear();
+        bytes_ = emptyList(com.google.protobuf.ByteString.class);
         return this;
       }
 
@@ -4191,6 +4406,14 @@ java.lang.String defaultValue) {
         } else {
           result.dataPacketList_ = dataPacketListBuilder_.buildProtobufList();
         }
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.stringBytesMap_ = internalGetStringBytesMap();
+          result.stringBytesMap_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          bytes_.makeImmutable();
+          result.bytes_ = bytes_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -4340,6 +4563,22 @@ java.lang.String defaultValue) {
             }
             onChanged();
           }
+        }
+        if (other.getStringBytesMapCount() > 0) {
+          internalGetMutableStringBytesMap().mergeFrom(
+              other.internalGetStringBytesMap());
+          bitField0_ |= 0x00002000;
+        }
+        if (!other.bytes_.isEmpty()) {
+          if (bytes_.isEmpty()) {
+            bytes_ = other.bytes_;
+            bytes_.makeImmutable();
+            bitField0_ |= 0x00004000;
+          } else {
+            ensureBytesIsMutable(/* capacity= */ -1);
+            bytes_.addAll(other.bytes_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -4512,6 +4751,21 @@ java.lang.String defaultValue) {
                 }
                 break;
               } // case 106
+              case 114: {
+                com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ByteString>
+                stringBytesMap__ = input.readMessage(
+                    StringBytesMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableStringBytesMap().getMutableMap().put(
+                    stringBytesMap__.getKey(), stringBytesMap__.getValue());
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                com.google.protobuf.ByteString v = input.readBytes();
+                ensureBytesIsMutable(/* capacity= */ -1);
+                bytes_.add(v);
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6246,6 +6500,218 @@ java.lang.String defaultValue) {
         return dataPacketListBuilder_;
       }
 
+      private com.google.protobuf.MapField<
+          java.lang.String, com.google.protobuf.ByteString> stringBytesMap_;
+      private com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString>
+          internalGetStringBytesMap() {
+        if (stringBytesMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              StringBytesMapDefaultEntryHolder.defaultEntry);
+        }
+        return stringBytesMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ByteString>
+          internalGetMutableStringBytesMap() {
+        if (stringBytesMap_ == null) {
+          stringBytesMap_ = com.google.protobuf.MapField.newMapField(
+              StringBytesMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!stringBytesMap_.isMutable()) {
+          stringBytesMap_ = stringBytesMap_.copy();
+        }
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return stringBytesMap_;
+      }
+      public int getStringBytesMapCount() {
+        if (stringBytesMap_ == null) { return 0; }
+        return stringBytesMap_.getMap().size();
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      @java.lang.Override
+      public boolean containsStringBytesMap(
+          java.lang.String key) {
+        java.util.Objects.requireNonNull(key, "map key");
+        return internalGetStringBytesMap().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getStringBytesMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, com.google.protobuf.ByteString> getStringBytesMap() {
+        return getStringBytesMapMap();
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, com.google.protobuf.ByteString> getStringBytesMapMap() {
+        return internalGetStringBytesMap().getMap();
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+com.google.protobuf.ByteString getStringBytesMapOrDefault(
+          java.lang.String key,
+          /* nullable */
+com.google.protobuf.ByteString defaultValue) {
+        java.util.Objects.requireNonNull(key, "map key");
+        java.util.Map<java.lang.String, com.google.protobuf.ByteString> map =
+            internalGetStringBytesMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getStringBytesMapOrThrow(
+          java.lang.String key) {
+        java.util.Objects.requireNonNull(key, "map key");
+        java.util.Map<java.lang.String, com.google.protobuf.ByteString> map =
+            internalGetStringBytesMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearStringBytesMap() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        internalGetMutableStringBytesMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      public Builder removeStringBytesMap(
+          java.lang.String key) {
+        java.util.Objects.requireNonNull(key, "map key");
+        internalGetMutableStringBytesMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, com.google.protobuf.ByteString>
+          getMutableStringBytesMap() {
+        bitField0_ |= 0x00002000;
+        return internalGetMutableStringBytesMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      public Builder putStringBytesMap(
+          java.lang.String key,
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(key, "map key");
+        java.util.Objects.requireNonNull(value, "map value");
+        internalGetMutableStringBytesMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00002000;
+        return this;
+      }
+      /**
+       * <code>map&lt;string, bytes&gt; stringBytesMap = 14;</code>
+       */
+      public Builder putAllStringBytesMap(
+          java.util.Map<java.lang.String, com.google.protobuf.ByteString> values) {
+        internalGetMutableStringBytesMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00002000;
+        return this;
+      }
+
+      private com.google.protobuf.Internal.ProtobufList<com.google.protobuf.ByteString> bytes_ = emptyList(com.google.protobuf.ByteString.class);
+      private void ensureBytesIsMutable(int capacity) {
+        if (!bytes_.isModifiable()) {
+          bytes_ = makeMutableCopy(bytes_, capacity);
+        }
+        bitField0_ |= 0x00004000;
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @return A list containing the bytes.
+       */
+      public java.util.List<com.google.protobuf.ByteString>
+          getBytesList() {
+        bytes_.makeImmutable();
+        return bytes_;
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @return The count of bytes.
+       */
+      public int getBytesCount() {
+        return bytes_.size();
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @param index The index of the element to return.
+       * @return The bytes at the given index.
+       */
+      public com.google.protobuf.ByteString getBytes(int index) {
+        return bytes_.get(index);
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @param index The index to set the value at.
+       * @param value The bytes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBytes(
+          int index, com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        ensureBytesIsMutable(/* capacity= */ -1);
+        bytes_.set(index, value);
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @param value The bytes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBytes(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        ensureBytesIsMutable(/* capacity= */ -1);
+        bytes_.add(value);
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @param values The bytes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBytes(
+          java.lang.Iterable<? extends com.google.protobuf.ByteString> values) {
+        ensureBytesIsMutable(/* capacity= */ -1);
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, bytes_);
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated bytes bytes = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBytes() {
+        bytes_ = emptyList(com.google.protobuf.ByteString.class);
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:DataPacket)
     }
 
@@ -6333,6 +6799,11 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_DataPacket_IntStringMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_DataPacket_StringBytesMapEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_DataPacket_StringBytesMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_DataPacket_Table_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -6359,7 +6830,7 @@ java.lang.String defaultValue) {
         descriptor;
     static {
       java.lang.String[] descriptorData = {
-        "\n\020DataPacket.proto\"\311\010\n\nDataPacket\0223\n\014int" +
+        "\n\020DataPacket.proto\"\310\t\n\nDataPacket\0223\n\014int" +
         "DoubleMap\030\001 \003(\0132\035.DataPacket.IntDoubleMa" +
         "pEntry\022-\n\tintIntMap\030\002 \003(\0132\032.DataPacket.I" +
         "ntIntMapEntry\022\014\n\004ints\030\003 \003(\005\022\r\n\005longs\030\004 \003" +
@@ -6373,22 +6844,25 @@ java.lang.String defaultValue) {
         "DataPacket.Table\0223\n\014intStringMap\030\014 \003(\0132\035" +
         ".DataPacket.IntStringMapEntry\0226\n\016dataPac" +
         "ketList\030\r \003(\0132\036.DataPacket.RepeatedDataP" +
-        "acket\0323\n\021IntDoubleMapEntry\022\013\n\003key\030\001 \001(\005\022" +
-        "\r\n\005value\030\002 \001(\001:\0028\001\0320\n\016IntIntMapEntry\022\013\n\003" +
-        "key\030\001 \001(\005\022\r\n\005value\030\002 \001(\005:\0028\001\0326\n\024StringSt" +
-        "ringMapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t" +
-        ":\0028\001\0326\n\024StringDoubleMapEntry\022\013\n\003key\030\001 \001(" +
-        "\t\022\r\n\005value\030\002 \001(\001:\0028\001\0323\n\021StringIntMapEntr" +
-        "y\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:\0028\001\0324\n\022Str" +
-        "ingLongMapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 " +
-        "\001(\003:\0028\001\0323\n\021IntStringMapEntry\022\013\n\003key\030\001 \001(" +
-        "\005\022\r\n\005value\030\002 \001(\t:\0028\001\032/\n\005Table\022&\n\007entries" +
-        "\030\001 \003(\0132\025.DataPacket.TableCell\032:\n\tTableCe" +
-        "ll\022\016\n\006rowKey\030\001 \001(\t\022\016\n\006colKey\030\002 \001(\t\022\r\n\005va" +
-        "lue\030\003 \001(\t\032C\n\022RepeatedDataPacket\022\014\n\004uuid\030" +
-        "\001 \001(\t\022\037\n\ndataPacket\030\002 \001(\0132\013.DataPacketBA" +
-        "\n.com.vv.personal.twm.artifactory.genera" +
-        "ted.dataB\017DataPacketProtob\006proto3"
+        "acket\0227\n\016stringBytesMap\030\016 \003(\0132\037.DataPack" +
+        "et.StringBytesMapEntry\022\r\n\005bytes\030\017 \003(\014\0323\n" +
+        "\021IntDoubleMapEntry\022\013\n\003key\030\001 \001(\005\022\r\n\005value" +
+        "\030\002 \001(\001:\0028\001\0320\n\016IntIntMapEntry\022\013\n\003key\030\001 \001(" +
+        "\005\022\r\n\005value\030\002 \001(\005:\0028\001\0326\n\024StringStringMapE" +
+        "ntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\0326\n\024" +
+        "StringDoubleMapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005val" +
+        "ue\030\002 \001(\001:\0028\001\0323\n\021StringIntMapEntry\022\013\n\003key" +
+        "\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:\0028\001\0324\n\022StringLongM" +
+        "apEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\003:\0028\001\032" +
+        "3\n\021IntStringMapEntry\022\013\n\003key\030\001 \001(\005\022\r\n\005val" +
+        "ue\030\002 \001(\t:\0028\001\0325\n\023StringBytesMapEntry\022\013\n\003k" +
+        "ey\030\001 \001(\t\022\r\n\005value\030\002 \001(\014:\0028\001\032/\n\005Table\022&\n\007" +
+        "entries\030\001 \003(\0132\025.DataPacket.TableCell\032:\n\t" +
+        "TableCell\022\016\n\006rowKey\030\001 \001(\t\022\016\n\006colKey\030\002 \001(" +
+        "\t\022\r\n\005value\030\003 \001(\t\032C\n\022RepeatedDataPacket\022\014" +
+        "\n\004uuid\030\001 \001(\t\022\037\n\ndataPacket\030\002 \001(\0132\013.DataP" +
+        "acketBA\n.com.vv.personal.twm.artifactory" +
+        ".generated.dataB\017DataPacketProtob\006proto3"
       };
       descriptor = com.google.protobuf.Descriptors.FileDescriptor
         .internalBuildGeneratedFileFrom(descriptorData,
@@ -6404,7 +6878,7 @@ java.lang.String defaultValue) {
     internal_static_DataPacket_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DataPacket_descriptor,
-        new java.lang.String[] { "IntDoubleMap", "IntIntMap", "Ints", "Longs", "Doubles", "StringStringMap", "StringDoubleMap", "StringIntMap", "StringLongMap", "Strings", "Table", "IntStringMap", "DataPacketList", });
+        new java.lang.String[] { "IntDoubleMap", "IntIntMap", "Ints", "Longs", "Doubles", "StringStringMap", "StringDoubleMap", "StringIntMap", "StringLongMap", "Strings", "Table", "IntStringMap", "DataPacketList", "StringBytesMap", "Bytes", });
     internal_static_DataPacket_IntDoubleMapEntry_descriptor =
       internal_static_DataPacket_descriptor.getNestedType(0);
     internal_static_DataPacket_IntDoubleMapEntry_fieldAccessorTable = new
@@ -6447,20 +6921,26 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DataPacket_IntStringMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
-    internal_static_DataPacket_Table_descriptor =
+    internal_static_DataPacket_StringBytesMapEntry_descriptor =
       internal_static_DataPacket_descriptor.getNestedType(7);
+    internal_static_DataPacket_StringBytesMapEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_DataPacket_StringBytesMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_DataPacket_Table_descriptor =
+      internal_static_DataPacket_descriptor.getNestedType(8);
     internal_static_DataPacket_Table_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DataPacket_Table_descriptor,
         new java.lang.String[] { "Entries", });
     internal_static_DataPacket_TableCell_descriptor =
-      internal_static_DataPacket_descriptor.getNestedType(8);
+      internal_static_DataPacket_descriptor.getNestedType(9);
     internal_static_DataPacket_TableCell_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DataPacket_TableCell_descriptor,
         new java.lang.String[] { "RowKey", "ColKey", "Value", });
     internal_static_DataPacket_RepeatedDataPacket_descriptor =
-      internal_static_DataPacket_descriptor.getNestedType(9);
+      internal_static_DataPacket_descriptor.getNestedType(10);
     internal_static_DataPacket_RepeatedDataPacket_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DataPacket_RepeatedDataPacket_descriptor,
