@@ -78,6 +78,11 @@ message CompanyOfficer {
   string age = 5;
 }
 
+message SimpleImntValueData {
+  map<string, double> imntValMap = 1;
+  repeated string imnts = 2;
+}
+
 enum Direction {
   BUY = 0;
   SELL = 1;

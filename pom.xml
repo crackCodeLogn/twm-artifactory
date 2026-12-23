@@ -6,7 +6,7 @@
 
     <groupId>com.vv.personal</groupId>
     <artifactId>twm-artifactory</artifactId>
-    <version>1.2.5</version>
+    <version>1.2.6</version>
     <description>Serves as the common classes access points across all related TWM modules for comms</description>
     <packaging>jar</packaging>
 
@@ -21,7 +21,7 @@
 
         <commons-lang3.version>3.22.0</commons-lang3.version>
         <google-guava.version>33.8.0-jre</google-guava.version>
-        <protobuf.version>4.37.0</protobuf.version>
+        <protobuf.version>4.37.1</protobuf.version>
 
         <junit5.version>6.1.3</junit5.version>
     </properties>
